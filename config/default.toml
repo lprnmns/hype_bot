@@ -1,0 +1,27 @@
+[exchange]
+api_url = "https://api.hyperliquid.xyz"
+ws_url = "wss://api.hyperliquid.xyz"
+vault_address = "0x0000000000000000000000000000000000000000"
+private_key = ""
+request_timeout_ms = 5000
+connection_pool_size = 10
+
+[strategy]
+asset_id = 1
+entry_edge_threshold_bps = 20.0
+exit_edge_threshold_bps = 1.0
+max_leverage = 3.0
+min_position_size_usdc = 10.0
+max_position_size_usdc = 100.0
+max_open_positions = 5
+alo_timeout_secs = 1800
+
+[portfolio]
+max_account_risk_percent = 5.0
+stop_loss_percent = -5.0
+initial_balance_usdc = 200.0
+
+[monitoring]
+log_level = "info"
+metrics_interval_secs = 60
+alert_on_rejection_count = 10
